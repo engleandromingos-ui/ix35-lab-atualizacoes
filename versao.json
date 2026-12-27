@@ -1,9 +1,9 @@
 {
- "v": 202612270922,
- "arquivo": "casa-202612270922.html",
- "tamanho": 7706755,
- "sha256": "03d436c345f89d3cfe42a469cdfcd036597ac6cbcfdfda3def2b267b50430148",
- "notas": "Nova aba Sugestões em Montar: escolha cômodos e apoios, veja as plantas pelo menor preço e toque em Modificar. E a trava Sala na frente, cozinha nos fundos.",
+ "v": 202612270929,
+ "arquivo": "casa-202612270929.html",
+ "tamanho": 7722781,
+ "sha256": "ae2cdf04477c9accdd76ac8c5405bd5cfb7c11f62724a30544e1798b4248700f",
+ "notas": "Nova aba Telhado: remover, uma ou duas águas, borboleta e embutido, 7 telhas, caimento, elevado e estrutura em metalon, perfil U, madeira ou treliça.",
  "apkCodigo": 6,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
