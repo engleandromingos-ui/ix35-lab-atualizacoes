@@ -1,9 +1,9 @@
 {
- "v": 202612270902,
- "arquivo": "casa-202612270902.html",
- "tamanho": 7681921,
- "sha256": "89849d21b0b4d3785415742a87543cee0b5f12fae4d3b9cd3d39e5337a1c7f48",
- "notas": "A câmera só muda no botão Câmera. Novo: Reiniciar do zero, no fim da tela Modelo e nas Configurações, com cópia guardada antes.",
+ "v": 202612270915,
+ "arquivo": "casa-202612270915.html",
+ "tamanho": 7692778,
+ "sha256": "04bf6e799527e4e5a53ee56dfbbbe07b5a126ba859ad35bf612d80aad7f8776c",
+ "notas": "Desenho: Mover troca cômodos de lugar com o dedo. Toque num cômodo para digitar largura e comprimento. Botão Medidas muda o vão entre os containers.",
  "apkCodigo": 6,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
