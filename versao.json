@@ -1,9 +1,9 @@
 {
- "v": 202612270937,
- "arquivo": "casa-202612270937.html",
- "tamanho": 7738589,
- "sha256": "4ed3c142e15d6e996e41141553796c55fb910faf0f587541a420cfe57f1503d5",
- "notas": "Instalador 1.6: entrada com a conta Google, projeto separado por usuário, PIN, tela cheia e receber links pelo Compartilhar. Toque em Baixar instalador novo.",
+ "v": 202612270955,
+ "arquivo": "casa-202612270955.html",
+ "tamanho": 7745982,
+ "sha256": "dc5bede40d159b953655a742a5fffbad0e534eb6ef3a2007fa7210471cdd8ac3",
+ "notas": "Oficina separada com andar de cima, passo a passo: escada por dentro, sacada e deck, em Montar, Deck e varandas. Instalador 1.6 com conta Google.",
  "apkCodigo": 7,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
