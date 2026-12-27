@@ -1,9 +1,9 @@
 {
- "v": 202612270853,
- "arquivo": "casa-202612270853.html",
- "tamanho": 7679472,
- "sha256": "2fb61b682dd2b806f25365276788e90bc1915059d25d25bdb4d2d02d61178150",
- "notas": "Desenhe a planta com o dedo: paredes, portas, janelas e cômodos. O app confere e leva para o 3D. Em Montar, Cômodos, Abrir o desenho.",
+ "v": 202612270902,
+ "arquivo": "casa-202612270902.html",
+ "tamanho": 7681921,
+ "sha256": "89849d21b0b4d3785415742a87543cee0b5f12fae4d3b9cd3d39e5337a1c7f48",
+ "notas": "A câmera só muda no botão Câmera. Novo: Reiniciar do zero, no fim da tela Modelo e nas Configurações, com cópia guardada antes.",
  "apkCodigo": 6,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
