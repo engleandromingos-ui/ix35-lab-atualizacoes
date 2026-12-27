@@ -1,9 +1,9 @@
 {
- "v": 202612270932,
- "arquivo": "casa-202612270932.html",
- "tamanho": 7735552,
- "sha256": "a0bdc29791f53d116c65e5e356cff33fb8a8058866510d1735175f979d12ea14",
- "notas": "Engenharia ganhou a aba Cortes: janelas, portas e lateral inteira, com esforço, viga, pilar e simulador. Containers mostra os tamanhos que existem.",
- "apkCodigo": 6,
+ "v": 202612270937,
+ "arquivo": "casa-202612270937.html",
+ "tamanho": 7738589,
+ "sha256": "4ed3c142e15d6e996e41141553796c55fb910faf0f587541a420cfe57f1503d5",
+ "notas": "Instalador 1.6: entrada com a conta Google, projeto separado por usuário, PIN, tela cheia e receber links pelo Compartilhar. Toque em Baixar instalador novo.",
+ "apkCodigo": 7,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
