@@ -1,6 +1,106 @@
 {
  "f": "casa-leiloes",
- "em": "2026-12-28T01:05:00-03:00",
- "txt": "63 leilões abertos na lista do app, conferidos de 25 a 27/12/2026.",
- "d": {}
+ "em": "2026-12-28T05:04:00-03:00",
+ "txt": "2 apartamentos novos da Caixa em Londrina (2º leilão em 29/01) e 1 correção: a casa do Tropical B é meio lote e pode já ter saído de venda. Nenhum terreno ou casa inteira nova pôde ser confirmado. Ficaram de fora partes de imóvel (Jardim Ecoville I, Jacomo Violin, Monte Carlo) e uma faixa no Jardim Everest onde não se pode construir. Falta abrir 4 lotes do Spencer (março), um deles na Rua Café Mundo Novo, 239. A casa do Ouro Verde e o apto do Spazio Lille vencem em 30/12.",
+ "d": {
+  "l28": {
+   "m": 125,
+   "ocup": "ocupado",
+   "visto": "2026-12-28",
+   "dividas": "No anúncio anterior do banco, no Superbid: IPTU por conta do vendedor e condomínio por conta do comprador. Confirme se a venda atual repete a regra",
+   "cond": "O anúncio desta casa no Superbid (R$ 225.000, propostas até 30/12) já tinha saído do site em 15/12, antes do prazo. Pode ter sido vendida ou retirada. A oferta de R$ 191.250 no Adva3 não abriu nesta consulta: confirme com o leiloeiro antes de qualquer passo.",
+   "ver": [
+    "Pode já ter saído de venda: o anúncio no Superbid sumiu antes do prazo",
+    "É meio lote: 50% do terreno, 125 m² de área ideal",
+    "Um anúncio do banco fala em cerca de 64 m² construídos, outro em 114 m²: confira a matrícula",
+    "Ocupada, com desocupação por conta do comprador",
+    "Ficou sem lance em 28/10 por R$ 199.000"
+   ],
+   "v": "Não vale a pena: é meio lote, está ocupada, a metragem não bate e talvez nem esteja mais à venda. Não serve para demolir."
+  },
+  "r20261228-1": {
+   "tipo": "apto",
+   "mod": "extrajudicial",
+   "org": "Caixa Econômica Federal",
+   "leiloeiro": "Nakakogue Leilões",
+   "cidade": "Londrina",
+   "r": "leste",
+   "d1": "2027-01-25T10:00",
+   "d2": "2027-01-29T10:00",
+   "fim": "2027-01-29T10:00",
+   "com": null,
+   "ocup": "não informado",
+   "fin": false,
+   "fgts": true,
+   "caixa": true,
+   "condMes": null,
+   "parc": null,
+   "ed": null,
+   "onus": [],
+   "visto": "2026-12-28",
+   "pag": "À vista, com recursos próprios; permite usar FGTS se você se enquadrar",
+   "dividas": "Condomínio e tributos são por conta do comprador, segundo a página. O valor devido não aparece",
+   "t": "Apartamento 303 no Vittace Jamil Scaff",
+   "e": "Avenida Jamil Scaff, 500, bloco 3, apto 303, Conjunto Alexandre Urbanas, Londrina",
+   "c": 40.54,
+   "aval": 205000,
+   "p1": 217846.05,
+   "p2": 123000,
+   "p": 123000,
+   "proc": "Imóvel Caixa 8787715974118; edital 0063/0226, item 211; matrícula 54.961, 3º RI",
+   "u": "https://spyleiloes.com.br/leilao/1080302/apartamento-conjunto-habitacional-alexandre-urb-avenida-jamil-scaff-londrina-pr",
+   "bom": [
+    "2º leilão 40% abaixo da avaliação",
+    "Aceita FGTS, com vaga de garagem"
+   ],
+   "ver": [
+    "Outro apto do mesmo condomínio está em licitação por R$ 90,7 mil, até 08/01",
+    "Ocupação, valor das dívidas e comissão não aparecem na página",
+    "O topo da página mostra 7h e a descrição, 10h: confirme a hora com o leiloeiro"
+   ],
+   "v": "Não tenha pressa: no mesmo condomínio há unidade por R$ 90,7 mil. Só compensa se a outra escapar."
+  },
+  "r20261228-2": {
+   "tipo": "apto",
+   "mod": "extrajudicial",
+   "org": "Caixa Econômica Federal",
+   "leiloeiro": "Nakakogue Leilões",
+   "cidade": "Londrina",
+   "r": "leste",
+   "d1": "2027-01-25T10:00",
+   "d2": "2027-01-29T10:00",
+   "fim": "2027-01-29T10:00",
+   "com": null,
+   "ocup": "não informado",
+   "fin": false,
+   "fgts": true,
+   "caixa": true,
+   "condMes": null,
+   "parc": null,
+   "ed": null,
+   "onus": [],
+   "visto": "2026-12-28",
+   "pag": "À vista, com recursos próprios; permite usar FGTS se você se enquadrar",
+   "dividas": "Condomínio e tributos são por conta do comprador, segundo a página. O valor devido não aparece",
+   "t": "Apartamento 402 na Estrada dos Pioneiros",
+   "e": "Estrada dos Pioneiros, 250, bloco 2, apto 402, Jardim Morumbi, Londrina",
+   "c": 41.14,
+   "aval": 239700,
+   "p1": 239700,
+   "p2": 145951.94,
+   "p": 145951.94,
+   "proc": "Imóvel Caixa 8787703132036; edital 0063/0226, item 215; matrícula 18.111, 4º RI",
+   "u": "https://spyleiloes.com.br/leilao/1081694/apartamento-estrada-dos-pioneiros-jardim-morumbi-londrina-pr",
+   "bom": [
+    "2º leilão 39% abaixo da avaliação",
+    "Aceita FGTS, com vaga de garagem"
+   ],
+   "ver": [
+    "Ocupação, valor das dívidas e comissão não aparecem na página",
+    "O topo da página mostra 7h e a descrição, 10h: confirme a hora com o leiloeiro",
+    "Compare com anúncios do mesmo prédio antes de dar lance"
+   ],
+   "v": "Preço razoável para morar ou alugar, sem ser pechincha. Não serve para o projeto da casa container."
+  }
+ }
 }
