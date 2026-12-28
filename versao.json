@@ -1,9 +1,9 @@
 {
- "v": 202612270955,
- "arquivo": "casa-202612270955.html",
- "tamanho": 7745982,
- "sha256": "dc5bede40d159b953655a742a5fffbad0e534eb6ef3a2007fa7210471cdd8ac3",
- "notas": "Oficina separada com andar de cima, passo a passo: escada por dentro, sacada e deck, em Montar, Deck e varandas. Instalador 1.6 com conta Google.",
- "apkCodigo": 7,
+ "v": 202612272344,
+ "arquivo": "casa-202612272344.html",
+ "tamanho": 8407736,
+ "sha256": "3d396769dfabbc74d939ca431568819083ba1bac3667364e5e3d7915951ff208",
+ "notas": "Modo Leilão em tela cheia: mapa, busca por frase, nota de segurança, lucro na hora, leitor de edital, etapas com sócios e sala de lance. 6 lotes novos.",
+ "apkCodigo": 8,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
