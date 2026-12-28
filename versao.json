@@ -1,9 +1,9 @@
 {
- "v": 202612272344,
- "arquivo": "casa-202612272344.html",
- "tamanho": 8407736,
- "sha256": "3d396769dfabbc74d939ca431568819083ba1bac3667364e5e3d7915951ff208",
- "notas": "Modo Leilão em tela cheia: mapa, busca por frase, nota de segurança, lucro na hora, leitor de edital, etapas com sócios e sala de lance. 6 lotes novos.",
+ "v": 202612280055,
+ "arquivo": "casa-202612280055.html",
+ "tamanho": 8664526,
+ "sha256": "243424f6dd5981bdff54c313f71a6e1452d964b645fc104e0aaaf0385583823f",
+ "notas": "Mapa novo com cada lote na posição da casa, Google Maps na ficha, comércio e acessos em volta, nota de localização, filtro por valor e lista de leilões automática",
  "apkCodigo": 8,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
