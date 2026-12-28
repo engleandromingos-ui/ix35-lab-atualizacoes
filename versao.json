@@ -1,9 +1,9 @@
 {
- "v": 202612280055,
- "arquivo": "casa-202612280055.html",
- "tamanho": 8664526,
- "sha256": "243424f6dd5981bdff54c313f71a6e1452d964b645fc104e0aaaf0385583823f",
- "notas": "Mapa novo com cada lote na posição da casa, Google Maps na ficha, comércio e acessos em volta, nota de localização, filtro por valor e lista de leilões automática",
+ "v": 202612280624,
+ "arquivo": "casa-202612280624.html",
+ "tamanho": 8665328,
+ "sha256": "adfdb7abe43b49ea1cdb87fd2cf13b0e5c6e4250564e9993aede4ebe02bc24d1",
+ "notas": "Lote com rua desconhecida agora aparece no mapa pelo bairro, com pino tracejado",
  "apkCodigo": 8,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
