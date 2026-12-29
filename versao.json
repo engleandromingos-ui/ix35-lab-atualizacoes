@@ -1,9 +1,9 @@
 {
- "v": 202612280624,
- "arquivo": "casa-202612280624.html",
- "tamanho": 8665328,
- "sha256": "adfdb7abe43b49ea1cdb87fd2cf13b0e5c6e4250564e9993aede4ebe02bc24d1",
- "notas": "Lote com rua desconhecida agora aparece no mapa pelo bairro, com pino tracejado",
+ "v": 202612290010,
+ "arquivo": "casa-202612290010.html",
+ "tamanho": 8675272,
+ "sha256": "6797b76627750345c82845529cd30ab5b77be791e1e288ca16cbc7a370eaabcd",
+ "notas": "Regra fixa em toda planta: sala na frente, cozinha e lavanderia nos fundos com porta para o quintal. Mudança que quebra a regra não entra.",
  "apkCodigo": 8,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
