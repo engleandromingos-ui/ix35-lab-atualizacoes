@@ -1,9 +1,9 @@
 {
- "v": 202612290010,
- "arquivo": "casa-202612290010.html",
- "tamanho": 8675272,
- "sha256": "6797b76627750345c82845529cd30ab5b77be791e1e288ca16cbc7a370eaabcd",
- "notas": "Regra fixa em toda planta: sala na frente, cozinha e lavanderia nos fundos com porta para o quintal. Mudança que quebra a regra não entra.",
+ "v": 202612290037,
+ "arquivo": "casa-202612290037.html",
+ "tamanho": 8721383,
+ "sha256": "b4984f7a58883bab20919af92620b02dcbb7170e32a4ad3ece60c8e41b4b9af7",
+ "notas": "Modo livre: mova e estique os cômodos com os dedos, digite as medidas, ponha corredor no meio e faça esboços do zero. O app encaixa nos containers.",
  "apkCodigo": 8,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
