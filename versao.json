@@ -1,9 +1,9 @@
 {
- "v": 202612290037,
- "arquivo": "casa-202612290037.html",
- "tamanho": 8721383,
- "sha256": "b4984f7a58883bab20919af92620b02dcbb7170e32a4ad3ece60c8e41b4b9af7",
- "notas": "Modo livre: mova e estique os cômodos com os dedos, digite as medidas, ponha corredor no meio e faça esboços do zero. O app encaixa nos containers.",
+ "v": 202612312238,
+ "arquivo": "casa-202612312238.html",
+ "tamanho": 8793632,
+ "sha256": "106552a706b993accc8914b67b07023314a2e13fb101d75072cd4fe9ea132249",
+ "notas": "Balão para pedir mudanças, 21 tipos de container, corte com reforço, estrutura metálica e pé-direito duplo, escada por dentro e por fora, apagar e mover portas",
  "apkCodigo": 8,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
