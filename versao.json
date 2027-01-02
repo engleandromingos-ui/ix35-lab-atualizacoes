@@ -1,9 +1,9 @@
 {
- "v": 202701020105,
- "arquivo": "casa-202701020105.html",
- "tamanho": 8893911,
- "sha256": "920b7af4db6975ecb504506bead71218bec27e1b1ba2696930b4a13787d28296",
- "notas": "Revisão do projeto com envio ao agente, telhado e escada corrigidos, toda parede sai, imóveis por cidade, WhatsApp dos vendedores de container e menor preço de loja da região.",
+ "v": 202701020840,
+ "arquivo": "casa-202701020840.html",
+ "tamanho": 8941886,
+ "sha256": "9b2e256681a7fd74041038b04bfaa441e032c8fb2c2d7720dc174b4da0841ed5",
+ "notas": "Modo leilão com pesquisa por cidade. Já vem com Maringá, Arapongas, Apucarana, Sarandi e Rolândia, além de Londrina, Cambé e Ibiporã.",
  "apkCodigo": 8,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
