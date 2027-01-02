@@ -15,7 +15,7 @@ O app lê `leiloes.json` ao abrir. `robo/base.json` traz os lotes que já vêm d
 | t | título curto, ex. "Casa em lote de 250 m² no Aquiles" |
 | tipo | terreno, casa, madeira, apto |
 | mod | judicial, extrajudicial, licitacao, venda-direta, venda-online |
-| r | sol, leonor, colinas, bandeirantes, tokio, shangrila, columbia, versalhes, olimpico, outros-oeste, norte, sul, leste, centro, cambe, ibipora |
+| r | sol, leonor, colinas, bandeirantes, tokio, shangrila, columbia, versalhes, olimpico, outros-oeste, norte, sul, leste, centro, cambe, ibipora. Em qualquer outra cidade use `outra` e escreva o nome certo em `cidade` (Maringá, Arapongas, Apucarana, Rolândia, Sarandi). O app separa a lista pela `cidade` |
 | p | menor lance que ainda vale (número) |
 | p1, d1, p2, d2 | lance e data de cada praça (data `AAAA-MM-DDThh:mm`, hora de Brasília) |
 | fim | última data |
