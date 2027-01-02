@@ -1,9 +1,9 @@
 {
- "v": 202701010113,
- "arquivo": "casa-202701010113.html",
- "tamanho": 8850471,
- "sha256": "83846ab730122b9eceebcef605e9a8015192ddfb03bda5870f988c399782ddbd",
- "notas": "Edição completa do vão entre containers. Toque em qualquer parede para mover, tirar, abrir ou fechar, com reforço se for do container. Despensa com porta para a cozinha.",
+ "v": 202701020105,
+ "arquivo": "casa-202701020105.html",
+ "tamanho": 8893911,
+ "sha256": "920b7af4db6975ecb504506bead71218bec27e1b1ba2696930b4a13787d28296",
+ "notas": "Revisão do projeto com envio ao agente, telhado e escada corrigidos, toda parede sai, imóveis por cidade, WhatsApp dos vendedores de container e menor preço de loja da região.",
  "apkCodigo": 8,
  "apk": "https://raw.githubusercontent.com/engleandromingos-ui/ix35-lab-atualizacoes/casa-container/minha-casa-container.apk"
 }
